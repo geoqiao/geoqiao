@@ -1,8 +1,8 @@
 # Hi, I'm Geo Qiao
 
-**I make tools for the way I work — and a few things just for fun.**
+By day, I build LLM workflows that orchestrate voice and chat agents in production. After hours, I tinker with AI coding workflows and build small tools. I write about what I try and the trade-offs I make.
 
-Post-loan strategy analyst by day. Usually tinkering with Python, TypeScript, or AI coding workflows.
+[md2xarticle](https://md2xarticle.com) turns Markdown into X Article drafts.
 
 [Blog](https://geoqiao.me/) · [About me](https://geoqiao.me/about/) · [RSS](https://geoqiao.me/atom.xml)
 
